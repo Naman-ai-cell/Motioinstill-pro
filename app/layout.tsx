@@ -1,0 +1,2 @@
+export const metadata={title:'Motion and Still',description:'Premium Photography in Varanasi'};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html><body style={{margin:0,fontFamily:'Arial',background:'#0a0a0a',color:'white'}}>{children}</body></html>}

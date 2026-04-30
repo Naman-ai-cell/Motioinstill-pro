@@ -1,0 +1,1 @@
+export default function Home(){return <main style={{padding:'60px',textAlign:'center'}}><h1>Motion and Still</h1><p>Still in every memory. Where moments become legacy.</p><p>Luxury Photography & Films in Varanasi</p><a href='/contact'>Book Now</a></main>}

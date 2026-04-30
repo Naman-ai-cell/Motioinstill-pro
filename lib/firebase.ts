@@ -1,0 +1,1 @@
+export const firebaseConfig={apiKey:'ADD_KEYS_HERE'};

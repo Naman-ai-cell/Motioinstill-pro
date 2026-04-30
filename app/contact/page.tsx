@@ -1,0 +1,1 @@
+export default function Contact(){return <main style={{padding:40}}><h1>Contact</h1><form><input placeholder='Name'/><br/><input placeholder='Phone'/><br/><button>Submit</button></form></main>}
